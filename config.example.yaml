@@ -1,0 +1,15 @@
+analysis:
+  threshold_dark_matter_rate: 0.15
+  threshold_high_risk_deduction: 50000
+
+output:
+  formats:
+    - console
+    - markdown
+    - html
+    - excel
+  chart_style: seaborn
+
+api:
+  host: 0.0.0.0
+  port: 8000
